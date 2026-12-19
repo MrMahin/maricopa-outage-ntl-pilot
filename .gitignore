@@ -1,0 +1,20 @@
+# data and caches
+data/*
+!data/README.md
+eagle/
+ntl_cache/
+nasa_downloads/
+*.h5
+*.zip
+Eagle_I_US_*.csv
+eaglei_outages_*.csv
+MCC.csv
+maricopa_event_shortlist.csv
+ntl_county_daily*.csv
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+# secrets
+.env
+*credentials*
+*.json

@@ -1,0 +1,10 @@
+earthengine-api
+pandas
+numpy
+scipy
+matplotlib
+# only for scripts/01b_nasa_export_county_ntl.py
+earthaccess
+h5py
+geopandas
+shapely

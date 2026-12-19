@@ -1,0 +1,7 @@
+category,events,median_peak_customers,max_peak_customers,median_duration_h,max_duration_h
+Thunderstorm,92,3476.0,80259.0,17.0,85
+Heat,27,1770.0,5781.0,13.0,40
+High wind,14,1494.0,5803.0,11.0,18
+Winter / freeze,9,1758.0,11027.0,11.0,20
+Heat + thunderstorm,6,2916.0,36323.0,18.0,34
+Fire weather,1,1138.0,1138.0,7.0,7
