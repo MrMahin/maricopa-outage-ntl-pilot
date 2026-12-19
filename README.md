@@ -54,9 +54,6 @@ Eight events, one county; county-wide index with no moonlight correction; lit-pi
 go/no-go thresholds are the author's; VNP46A2 date labelling not independently verified; EAGLE-I coverage was thinner
 before about 2019. Details in `docs/methods.md` and `docs/pilot_findings.md`.
 
-## AI assistance
-The scripts and notebook were drafted with AI assistance (Claude, Anthropic) and then run, checked and edited by the author
-(for example, the author corrected the raw EAGLE-I outage column name to `sum`). Review before reuse.
 
-## Author and licence
-[Your name, affiliation]. Licence: **not yet chosen** (add one before making the repository public).
+
+
